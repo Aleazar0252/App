@@ -1,0 +1,9 @@
+{
+  "gesture_name": "D",
+  "description": "Not",
+  "created_at": "2025-10-18T13:47:18.156682",
+  "total_samples_collected": 100,
+  "target_samples": 100,
+  "has_image": true,
+  "image_filename": "D_representation.jpg"
+}
