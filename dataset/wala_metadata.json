@@ -1,0 +1,9 @@
+{
+  "gesture_name": "wala",
+  "description": "asasda",
+  "created_at": "2025-10-14T08:01:52.838939",
+  "total_samples_collected": 100,
+  "target_samples": 100,
+  "has_image": true,
+  "image_filename": "wala_representation.jpg"
+}
